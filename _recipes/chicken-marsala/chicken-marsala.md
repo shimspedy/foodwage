@@ -1,5 +1,5 @@
 ---
-
+date: 2023-10-15 10:00:00 +0000
 layout: recipe
 permalink: recipes/chicken-marsala 
 title:  "Chicken Marsala"
@@ -43,4 +43,6 @@ directions:
 - Pour Marsala mixture into pan, making sure to scrape in all the gelatin. Bring to a boil, whisking and scraping up any browned bits from bottom of pan, until liquids are reduced by about three-quarters. Add butter and soy sauce and whisk constantly until emulsified and sauce takes on the consistency of heavy cream. Season with salt and pepper. Taste sauce and adjust with a small amount of vinegar or lemon juice, as needed.
 - Return chicken cutlets to pan, swirling to bathe them in the sauce and warm them through. If the sauce begins to break at any point, swirl in a splash of water to bring it back together. Transfer to a warmed serving plate, spooning sauce all over chicken. Garnish with parsley and serve.
 
---- 
+---
+
+This classic Italian-American chicken Marsala recipe delivers restaurant-quality results right in your home kitchen. Tender, pan-seared chicken cutlets are bathed in a luxuriously rich sauce made with sweet Marsala wine, earthy cremini mushrooms, and aromatic shallots. The secret to achieving that silky, glossy sauce lies in a few professional techniques: dredging the chicken lightly in flour for a golden crust, using unflavored gelatin to create body, and finishing with cold butter for a velvety emulsion. Ready in under an hour, this elegant dish pairs beautifully with creamy mashed potatoes, buttered egg noodles, or crusty Italian bread to soak up every drop of that incredible sauce. Whether you're planning a romantic dinner for two or impressing guests at your next dinner party, this chicken Marsala recipe is sure to become a beloved staple in your cooking repertoire.
