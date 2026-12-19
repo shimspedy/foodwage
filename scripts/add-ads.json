@@ -1,0 +1,7 @@
+{
+  "admiral": "A-646051708A1711284F5931A9-8",
+  "article": [],
+  "pages": "^/recipes/[^/]+",
+  "markup": "recipepage",
+  "skip": "^/recipes/index"
+}

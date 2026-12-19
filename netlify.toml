@@ -1,6 +1,7 @@
 [build]
-  command = "bundle install && bundle exec jekyll build"
+  command = "bundle install && bundle exec jekyll build && node scripts/add-ads.mjs _site"
   publish = "_site"
 
 [build.environment]
   RUBY_VERSION = "3.2.2"
+  NODE_VERSION = "22"

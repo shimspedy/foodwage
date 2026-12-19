@@ -22,7 +22,7 @@ collections:
   meal:
     output: true
 
-exclude: ['Gemfile', 'Gemfile.lock', 'Rakefile', 'README.md','_static']
+exclude: ['Gemfile', 'Gemfile.lock', 'Rakefile', 'README.md','_static','scripts']
 
 pagination:
   enabled: true
